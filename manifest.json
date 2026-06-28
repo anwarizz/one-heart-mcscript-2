@@ -1,0 +1,41 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "One Heart",
+    "description": "One Heart Behavior Pack",
+    "uuid": "ae29362a-ca89-0c13-cb0c-0633ea88f7a6",
+    "version": [1, 1, 1],
+    "min_engine_version": [1, 20, 0]
+  },
+  "metadata": {
+    "authors": ["pakde/willy"],
+    "generated_with": {
+      "blockbench_item_wizard": ["1.2.4"]
+    },
+    "product_type": "addon"
+  },
+  "modules": [
+    {
+      "description": "Behavior",
+      "version": [1, 1, 1],
+      "uuid": "04ef97a4-0b5e-7590-22c9-ae9cc4dce342",
+      "type": "data"
+    },
+    {
+      "type": "script",
+      "uuid": "a7feb574-fbf6-412e-bb0b-641019ee2f68",
+      "version": [1, 1, 1],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.8.0"
+    },
+    {
+      "uuid": "4f38e512-451f-d1f6-0709-04b5c01f79d7",
+      "version": [1, 1, 1]
+    }
+  ]
+}
